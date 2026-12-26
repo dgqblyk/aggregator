@@ -65,6 +65,7 @@ jobs:
           fi
 
       - name: Refresh
+        continue-on-error: true
         run: python -u subscribe/collect.py --all --refresh --overwrite --skip
 
       - name: Timestamp
